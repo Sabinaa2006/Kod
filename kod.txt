@@ -1,0 +1,42 @@
+//Ədədin Sadə və mürəkkəb olub olmadığını yoxlamaq
+int n = 7;
+int say = 0;
+
+for (int i = 1; i <= n; i++)
+{
+    if (n % i == 0)
+    {
+        say++;
+    }
+}
+
+if (say == 2)
+{
+    Console.WriteLine("Eded saddedir");
+}
+else
+{
+    Console.WriteLine("Eded murekkebdir");
+}
+
+//palindrom olub olmadigi yoxlamaq
+int m = 121;
+int temp = m;
+int ters = 0;
+int qaliq;
+
+while (m > 0)
+{
+    qaliq = m % 10;
+    ters = ters * 10 + qaliq;
+    m = m / 10;
+}
+
+if (temp == ters)
+{
+    Console.WriteLine("Eded palindromdur");
+}
+else
+{
+    Console.WriteLine("Eded palindrom deyil");
+}
